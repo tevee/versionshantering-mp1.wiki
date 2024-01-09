@@ -4,7 +4,6 @@ The Fetch API Module handles communication with the [Spoonacular API](https://sp
 
 ## Exported Functions
 
-***
 
 ### getRandomRecipes(filters)
 
