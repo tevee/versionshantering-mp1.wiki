@@ -11,7 +11,7 @@ Parameters:
 ** valid keys: includeTags, excludeTags, number
 Returns: The fetched recipes.
 
-## getRecipesByIngredients(filters)
+### getRecipesByIngredients(filters)
 Purpose: Get recipes based on provided ingredients.
 Parameters:
 * filters (required): An object containing filters for the API request. Must include "ingredients".
@@ -21,7 +21,7 @@ Returns: The fetched recipes.
 ## API Communication
 All API requests are routed through fetchData(), to reduce code repetition.
 
-## fetchData(url)
+### fetchData(url)
 Purpose: Fetch and return data from URL.
 Parameters:
 * url (required): Full request URL.
