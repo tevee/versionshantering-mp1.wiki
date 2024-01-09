@@ -20,8 +20,8 @@ The Fetch API Module handles communication with the [Spoonacular API](https://sp
 **Purpose**: Get recipes based on provided ingredients.
 
 **Parameters**:
-- filters (required): An object containing filters for the API request. Must include "ingredients".
-  - valid keys: ingredients, number, limitLicense, ranking, ignorePantry
+- `filters`(required): An object containing filters for the API request. Must include "ingredients".
+  - Valid keys: `ingredients`, `number`, `limitLicense`, `ranking`, `ignorePantry`
 
 **Returns**: The fetched recipes.
 
