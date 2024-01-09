@@ -54,6 +54,7 @@ All API requests are routed through `fetchData()`.
 
 **Returns**: Full URL.
 
+***
 
 ### getFilterString(filters)
 
@@ -64,6 +65,7 @@ All API requests are routed through `fetchData()`.
 
 **Returns**: Query string.
 
+***
 
 ### convertCamelToKebab(string)
 
