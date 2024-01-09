@@ -27,7 +27,6 @@ The Fetch API Module handles communication with the [Spoonacular API](https://sp
 
 **Returns**: The fetched recipes.
 
-***
 
 ## API Communication
 
@@ -44,11 +43,9 @@ All API requests are routed through `fetchData()`.
 
 **Returns**: Promise of data.
 
-***
 
 ## Helper Functions
 
-***
 
 ### generateURL(endpoint, filters)
 
@@ -81,5 +78,3 @@ All API requests are routed through `fetchData()`.
 - `string` (required): String to be transformed.
 
 **Returns**: Transformed string.
-
-***
