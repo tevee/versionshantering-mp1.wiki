@@ -32,7 +32,6 @@ The Fetch API Module handles communication with the [Spoonacular API](https://sp
 
 All API requests are routed through `fetchData()`.
 
-***
 
 ### fetchData(url)
 
