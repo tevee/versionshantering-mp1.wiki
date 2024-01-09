@@ -27,6 +27,27 @@ The Fetch API Module handles communication with the [Spoonacular API](https://sp
 
 **Returns**: Promise of the fetched recipes.
 
+***
+### getRandomRecipesExtended(filters)
+
+**Purpose**: Get random recipes with extended information based on filters.
+
+**Parameters**:
+- `filters` (optional): An object containing filters for the API request.
+  - Valid keys: `includeTags`, `excludeTags`, `number`.
+
+**Returns**: Promise of the fetched recipes.
+
+***
+
+### getRecipesInformation(ids)
+
+**Purpose**: Get additional information on recipes.
+
+**Parameters**:
+- `ids` (required): An array containing recipe ids.
+
+**Returns**: Promise of the fetched recipes.
 
 ## API Communication
 
