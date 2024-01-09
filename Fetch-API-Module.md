@@ -1,0 +1,52 @@
+# Overview
+The Fetch API Module handles communication with the [Spoonacular API](https://spoonacular.com/food-api).
+
+## Exported Functions
+The module exports two functions that return the requested data.
+
+### getRandomRecipes(filters)
+Purpose: Get random recipes based on provided filters.
+Parameters:
+* filters (optional): An object containing filters for the API request.
+** valid keys: includeTags, excludeTags, number
+Returns: The fetched recipes.
+
+## getRecipesByIngredients(filters)
+Purpose: Get recipes based on provided ingredients.
+Parameters:
+* filters (required): An object containing filters for the API request. Must include "ingredients".
+** valid keys: ingredients, number, limitLicense, ranking, ignorePantry
+Returns: The fetched recipes.
+
+## API Communication
+All API requests are routed through fetchData(), to reduce code repetition.
+
+## fetchData(url)
+Purpose: Fetch and return data from URL.
+Parameters:
+* url (required): Full request URL.
+Returns: Promise of data.
+
+## Helper Functions
+
+### generateURL(endpoint, filters)
+Purpose: Generate URL for the spoonacular API.
+Parameters:
+* filters (optional): An object containing filters for the API request.
+* endpoint (required): A string with the desired endpoint.
+Returns: Full URL.
+
+### getFilterString(filters)
+Purpose: Create API readable query string.
+Parameters:
+* filters (optional): An object containing filters for the API request.
+Returns: Query string.
+
+### convertCamelToKebab(string)
+Purpose: Turn camel case string to kebab case.
+Parameters:
+* string (required): string to be transformed.
+Returns: Transformed string.
+
+
+
