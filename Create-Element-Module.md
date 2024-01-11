@@ -1,7 +1,11 @@
-function createAndAppendElement(type, content, container)
+createElement.js create elements and add content from fetched API object
 
-function createStoredIngredientsEl(ingredient)
+# Exported Functions
 
-function createInstructionsForRecipe(steps, container)
+### createAndAppendElement(type, content, container)
 
-function createGlutenFreeRecipesEl(recipe)
+### createStoredIngredientsEl(ingredient)
+
+### createInstructionsForRecipe(steps, container)
+
+### createGlutenFreeRecipesEl(recipe)
