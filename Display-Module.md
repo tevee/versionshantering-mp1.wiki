@@ -9,17 +9,18 @@ createGlutenFreeRecipesEl
 
 # Exported function
 
-function displaySearchedIngredients(savedResultObj)
+### function displaySearchedIngredients(savedResultObj)
 
-function removePrevRecipeSearch()
+### function removePrevRecipeSearch()
 
-function removePrevIngredientSearch()
+### function removePrevIngredientSearch()
 
-function displayError(error)
+### function displayError(error)
 
-function displayRandomRecipe(data)
+### function displayRandomRecipe(data)
 
-function displayRecipeByIngredients(data)
+
+### function displayRecipeByIngredients(data)
 
 function displayInstructionsForRecipe(recipeArr, container)
 
