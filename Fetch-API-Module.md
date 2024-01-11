@@ -49,6 +49,30 @@ The Fetch API Module handles communication with the [Spoonacular API](https://sp
 
 **Returns**: Promise of the fetched recipes.
 
+***
+
+### getInstructionsFromRecipeById(id)
+
+ **Purpose**: Get instructions for recipe by id.
+
+**Parameters**: 
+- `id` (required): Id of a recipe.
+
+**Returns**: Promise of the instructions of a recipe.
+
+***
+
+### getRecipesWithComplexSearch(filters)
+
+**Purpose**: Search for recipes with complex search.
+
+**Parameters**: 
+- `filters` (optional): An object containing filters for the API request. Key `query` is required.
+  - Valid keys: `query`, `cuisine`, e.g. Refer to API documentation for the comprehensive list.
+
+**Returns**: Promise of recipes that match the filters.
+
+
 ## API Communication
 
 All API requests are routed through `fetchData()`.
