@@ -17,8 +17,8 @@ createGlutenFreeRecipesEl
 
 ### function displayError(error)
 
-### function displayRandomRecipe
-Purpose: Displays 
+### function displayRecipe
+Purpose: Displays random recipe (which are used on page "discover"). Iterates trough all the images and titles and appends to the gridsystem being used on first page "discover".
 
 Parameters: (optional): data
 
