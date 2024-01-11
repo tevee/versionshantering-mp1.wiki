@@ -37,7 +37,7 @@ Parameters: (optional): data
 Returns: none
 
 ### function displayInstructionsForRecipe
-Purpose: Display instructions for recipe. The function Loops trough the different steps of recipe instructions collected from the API. Creates a DIV and append all created p-element to the DIV.
+Purpose: Display instructions for recipe. The function iterates trough the different steps of recipe instructions collected from the API. Creates a DIV and append all created p-element to the DIV.
 Also creates a button to the popUpDiv.
 
 Parameters: (optional): recipeArr, container
