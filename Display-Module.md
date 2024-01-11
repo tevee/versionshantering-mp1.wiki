@@ -1,4 +1,13 @@
-import createStoredIngredientsEl, createAndAppendElement, createInstructionsForRecipe, createGlutenFreeRecipesEl from Create Element Module
+display.js handles error message, loops array to create corresponding elements and remove displayed elements
+
+# Imported functions
+
+createStoredIngredientsEl
+createAndAppendElement
+ createInstructionsForRecipe
+createGlutenFreeRecipesEl
+
+# Exported function
 
 function displaySearchedIngredients(savedResultObj)
 
