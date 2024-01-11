@@ -16,7 +16,7 @@ createGlutenFreeRecipesEl
 ### function removePrevIngredientSearch()
 
 ### function displayError(error)
-Purpose: Displays error. If a user types a ingredient that dosent match with the API respons, in other words, if the response results in an empty array a error message is displayed. 
+Purpose: If a user types a ingredient that dosent match with the API respons, in other words, if the response results in an empty array a error message will be displayed. If no random recipes on "discover" page are found then a error message will ve displayed to the user. If there are any other mistakes a message will be displayed to the user. 
 
 Parameters: (optional): error
 
