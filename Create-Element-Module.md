@@ -5,9 +5,7 @@ createElement.js creates element and add content from fetched API object
 ### createAndAppendElement
 Purpose: Create element and append to container. 
 
-Parameters (optinal): type, content, container
-
-filters (optional): An object containing filters for the API request.
+Parameters (optional): type, content, container
 
 Returns: The created element.
 
