@@ -1,4 +1,4 @@
-createElement.js create elements and add content from fetched API object
+createElement.js creates element and add content from fetched API object
 
 # Exported Functions
 
