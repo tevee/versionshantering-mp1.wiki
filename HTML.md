@@ -22,6 +22,11 @@ Each section is displayed with a grid-layout created in CSS.
 ### Recipes
 HTML layout: **Amanda**
 
+The HTML layout for the "recipe" website page have been made inside a wrapper div tag that contains all the content that the will be able to see. 
+
+The first thing visible on the page is a form made with a text input that's required to fill with specific ingredients you wish. Each ingredient you add will be added as a filter. You can add as many filters as you would like. When all filters are added, you search and you will recieve recipes from the API based of the filters added.
+
+When recipes are displayed each recipe will contain a picture and ingredients needed. If wanted you can display a pop-up with instructions.
 
 ### Contact
 HTML-Css: **Anne-lie**
