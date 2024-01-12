@@ -1,7 +1,7 @@
 # CSS
 CSS were mainly done by Elvira, Jesper, Anne-lie, and Amanda but has been modified by the whole group including Thien, Melinda, and Andrea.
 
-A specific Font-family has been added to create a more unique appearance on the whole website. 
+Two specific Font-familys has been added to create a more unique appearance on the whole website. 
 
 ## Header
 **Heading CSS: Amanda & Anne-lie**
