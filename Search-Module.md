@@ -27,7 +27,7 @@ displaySearchedIngredients, removePrevIngredientSearch, displayError, removePrev
 **Purpose:** Store the searched ingredient in array savedResults.ingredients and displays an element with the stored ingredient.
 
 **Parameters:**
-- `event`: is the event of the Event Listener
+- `event`: The event of the Event Listener
 
 ***
 
@@ -36,7 +36,7 @@ displaySearchedIngredients, removePrevIngredientSearch, displayError, removePrev
 **Purpose:** Loops the array with stored ingredients, checks whether the value of the event target matches a stored ingredient, finds the index of the stored ingredients and removes it from the array. Also removes the displayed element with the stored ingredient.
 
 **Parameters:**
-- `event`: is the event of the Event Listener
+- `event`: The event of the Event Listener
 
 ***
 
@@ -45,7 +45,7 @@ displaySearchedIngredients, removePrevIngredientSearch, displayError, removePrev
 **Purpose:** Fetches all the stored ingredients and display recipes. Also updates the element that displays all stored ingredients.
 
 **Parameters:**
-- `event`: is the event of the Event Listener
+- `event`: The event of the Event Listener
 
 ***
 
@@ -54,6 +54,6 @@ displaySearchedIngredients, removePrevIngredientSearch, displayError, removePrev
 **Purpose:** Display pop up container with instructions for corresponding recipe. Also removes the display upon clicking close.
 
 **Parameters:**
-- `event`: is the event of the Event Listener
+- `event`: The event of the Event Listener
 
 ***
