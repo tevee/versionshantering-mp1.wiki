@@ -22,9 +22,6 @@ Each section is displayed with a grid-layout created in CSS.
 ### Recipes
 HTML layout: **Amanda**
 
-The HTML layout for the "recipe" website page have been made inside a wrapper div tag to "hold" all the content that the user can see. The only thing visible when you first arrive on the page is a form made with a text input that's required to type specific ingredients inside. Each ingredient you add will be like a "filter function". For example you can write "pasta" and then add. If you want to you can add as many filters as you would like. All filters added, then you search and you will get recipes based of the filters that were added.
-
-When all recipes are visible you will be able to see all ingredients needed. Then you can choose to show instructions to get further information on how to cock the meal. A pop-up will show on top of the meal card. There will be a new button to close the instructions if you don't want to see them anymore.
 
 ### Contact
 HTML-Css: Anne-lie
