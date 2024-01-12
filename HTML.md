@@ -35,6 +35,7 @@ When recipes are displayed each recipe will contain a picture and ingredients ne
 
 ### Contact
 **HTML layout: Anne-lie**
+
 I was assigned to the contact page. I made a contact form for the user to contact us if they have any questions.
 In the form, I added inputs for name, mail, text area, and a send button. After everyone was almost finished with
 their pages, we collaborated with each other with both HTML and CSS.
