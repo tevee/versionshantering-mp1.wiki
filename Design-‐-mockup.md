@@ -1,4 +1,4 @@
-## Mockup
+# Mockup
 **Elvira Ericsson**
 
 Mockup made with Figma, inspired by simplicity and accessibility. Since the website has many different images with different recipes, the background needed to be as simple as possible to put the main focus on the recipes. Therefore I chose black, grey, and white colors. The colors change depending on dark/light mode. 
