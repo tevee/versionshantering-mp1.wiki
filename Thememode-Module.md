@@ -5,10 +5,13 @@ Toggles theme between dark and light mode
 
 ### handleDarkMode
 
-**Purpose:** Change theme mode if checkbox is true or false. True sets background and text color to dark mode. False sets background and text color to white mode.
-
 **Properties:**
-- set: `{ event }` is the event of the Event Listener
-- value: method that 
+- set: () method
+  - Parameters: none
+  - Purpose: Checks whether the operative system has light or dark mode enabled and sets the element checkbox with id toggleMode to true.
+
+- change: () method
+  - Parameters: `event`
+  - Purpose: Checks whether the element checkbox with id toggleMode is true in order to toggle between light/dark mode.
 
 ***
