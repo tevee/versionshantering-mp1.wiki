@@ -1,3 +1,5 @@
+Toggles theme between dark and light mode 
+
 # Exported functions
 
 ## handleDarkMode(event)
