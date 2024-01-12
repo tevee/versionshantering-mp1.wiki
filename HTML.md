@@ -24,10 +24,10 @@ HTML layout: **Amanda**
 
 
 ### Contact
-HTML-Css: Anne-lie
+HTML-Css: **Anne-lie**
 I was assigned to the contact page. I made a contact form for the user to contact us if they have any questions.
 In the form i added inputs for name, mejl, text area and a send button. After everyone was almost finished with
-their own pages, we have collaborated with each other with  
+their own pages, we have collaborated with each other with both html and css.
 
 
 ### About us
