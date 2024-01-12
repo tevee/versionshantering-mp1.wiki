@@ -47,27 +47,35 @@ document.querySelector(".close").addEventListener("click", hideSidebar);
 
 **Purpose:** Go to hamburger.js module for more info.
 
-***
-
 document.querySelector("nav").addEventListener("click", handleTabClick);
 
 **Purpose:** Go to tabs.js module for more info.
+
+***
 
 ### ingredientsFormEl.addEventListener("submit", handleGetAndDisplayIngredients);
 
 **Purpose:** Go to search.js module for more info.
 
+***
+
 ### storedIngredientsContainerEl.addEventListener("click", handleRemoveDisplayedIngredients);
 
 **Purpose:** Go to search.js module for more info.
+
+***
 
 ### searchRecipeFormEl.addEventListener("submit", handleGetRecipesByIngredients);
 
 **Purpose:** Go to search.js module for more info.
 
+***
+
 ### contentContainerEl.addEventListener("click", handlePopUpInstructions);
 
 **Purpose:** Go to search.js module for more info.
+
+***
 
 ### themeModeEl.addEventListener("change", handleDarkMode.change);
 
