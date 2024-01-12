@@ -5,8 +5,16 @@
 ## Website pages
 
 ### Discover
-HTML-layout: 
-    Elvira & Melinda
+HTML-layout: Elvira
+Discover new recipes on Discover-page that also acts as the Home-page. 
+
+There are three sections, one for random recipes, one for gluten free, and one for vegan recipes. 
+
+The HTML structure has one container that holds the three recipe-sections created with innerHTML in JavaScript. 
+
+Recipe images are randomly picked from API in JavaScipt using fetch, that includes the recipe name as well. 
+
+Each section is displayed with a grid-layout created in CSS.
     
 
 
