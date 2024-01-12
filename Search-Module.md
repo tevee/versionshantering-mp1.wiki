@@ -1,6 +1,14 @@
 # Overview
 Handles all search related Event Listener
 
+## Global variables
+- const ingredientsFormEl: is the element with id getIngredientsForm
+- const searchRecipeFormEl: is the element with id searchRecipe
+
+**Objects:**
+- savedResults
+-- property: ingredients, value: array
+
 ## Imported functions
 
 ### From Module fetchAPI.js
@@ -20,9 +28,9 @@ Handles all search related Event Listener
 
 ## Exported functions
 
-### handleDarkMode(event)
+### handleGetAndDisplayIngredients(event)
 
-**Purpose:** Change theme mode if checkbox is true or false. True sets background and text color to dark mode. False sets background and text color to white mode.
+**Purpose:** 
 
 **Parameters:**
 - (required): `{ event }` is the event of the Event Listener
