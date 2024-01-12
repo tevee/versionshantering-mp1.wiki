@@ -49,4 +49,8 @@ Its been a fun and learning prosses and the progress havent always been super sm
 
 I was assigned to make the footer for each page. I started off by making a HTML layout.
 
-Then i styled  the footer in CSS to make sue we got the result we all wanted. 
+Then i styled  the footer in CSS to make sue we got the result we all wanted.
+
+HTML-icons: **Anne-lie**
+
+I added the link to the social media icons from font awesome and made them links.
