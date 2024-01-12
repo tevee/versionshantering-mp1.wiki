@@ -6,6 +6,7 @@
 
 ### Discover
 HTML-layout: Elvira
+
 Discover new recipes on Discover-page that also acts as the Home-page. 
 
 There are three sections, one for random recipes, one for gluten free, and one for vegan recipes. 
