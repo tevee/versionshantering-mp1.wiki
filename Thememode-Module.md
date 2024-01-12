@@ -7,7 +7,7 @@ Toggles theme between dark and light mode
 
 **Properties:**
 - set: () method
-  - Parameters: none
+  - Parameters: `none`
   - Purpose: Checks whether the operative system has light or dark mode enabled and sets the element checkbox with id toggleMode to true.
 
 - change: () method
