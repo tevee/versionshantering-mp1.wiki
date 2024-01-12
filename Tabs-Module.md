@@ -1,7 +1,6 @@
 # Overview
 The Tabs module handles the tabs feature.
 
-
 ## Exported Functions
 
 
