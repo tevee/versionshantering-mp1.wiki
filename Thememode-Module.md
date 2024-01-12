@@ -5,7 +5,9 @@ Toggles theme between dark and light mode
 
 ### handleDarkMode(event)
 
-Parameters:
-(required): `{ event }`
+**Parameters:**
+- (required): `{ event }` is the event of the Event Listener
 
-**Purpose**
+**Purpose:**
+
+###
