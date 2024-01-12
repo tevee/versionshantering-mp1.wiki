@@ -1,5 +1,7 @@
 # HTML
 
+## Heading 
+
 ## Website pages
 
 ### Discover
@@ -13,3 +15,5 @@ HTML-layout:
 ### Contact
 
 ### About us
+
+##Footer
