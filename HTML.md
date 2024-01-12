@@ -6,6 +6,7 @@ The heading includes the website name, light/dark mode toggle, and the navbar.
 Depending on preferences the website can be set to either lightmode or darkmode by clicking on the toggle.
 
 The navbar contains different CSS depending on the two breakapoints for either mobile och dekstop view. The mobile view navbar contains a hamburger menu to get a more fitting design, unlike the laptop view where the navbar is displayed across the screen.
+**Anne-lie** did the hamburger menu but got help to make it work with javascript.
 
 ## Website pages
 
@@ -63,6 +64,6 @@ I was assigned to make the footer for each page. I started by making an HTML lay
 Then I styled the footer in CSS to make sure we got the result we all wanted.
 
 ### HTML-icons
-**Choosing icons: Anne-lie**
+Choosing icons: **Anne-lie**
 
 I added the link to the social media icons from Font Awesome and made them links.
