@@ -7,7 +7,7 @@ Handles all search related Event Listener
 
 **Objects:**
 - savedResults
--- property: ingredients, value: array
+- property: ingredients, value: array
 
 ## Imported functions
 
