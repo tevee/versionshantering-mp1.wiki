@@ -12,17 +12,11 @@ Handles all search related Event Listener
 
 ### From Module fetchAPI.js
 
-- getRecipesByIngredients
-- getInstructionsFromRecipeById
+getRecipesByIngredients, getInstructionsFromRecipeById
 
 ### From Module display.js
 
-- displaySearchedIngredients
-- removePrevIngredientSearch
-- displayError
-- removePrevRecipeSearch
-- displayRecipeByIngredients
-- displayInstructionsForRecipe
+displaySearchedIngredients, removePrevIngredientSearch, displayError, removePrevRecipeSearch, displayRecipeByIngredients, displayInstructionsForRecipe
 
 
 ## Exported functions
