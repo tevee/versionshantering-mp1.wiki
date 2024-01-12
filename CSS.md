@@ -12,6 +12,10 @@ A hamburger menu was made to fulfill the appearance from a mobile view.
 
 ## Discover <body>
 
+**Discover CSS: Elvira Ericsson**
+
+The discover page, also acting as home page, has a grid-layout to create a collage-like appearance where you can scroll through images and discover new recipes. The images also include the name of the recipes portrayed on the website. 
+
 ## Recipes <body>
 **Recipe CSS: Amanda**
 
