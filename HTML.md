@@ -23,8 +23,9 @@ Each section is displayed with a grid-layout created in CSS.
 
 ### Contact
 HTML-Css: Anne-lie
-I was asigned to the contact page. I made a contact form for the user to contact us if they have any questions.
-In the form i added inputs for name, mejl, text area and a send button.
+I was assigned to the contact page. I made a contact form for the user to contact us if they have any questions.
+In the form i added inputs for name, mejl, text area and a send button. After everyone was almost finished with
+their own pages, we have collaborated with each other with  
 
 
 ### About us
