@@ -1,13 +1,18 @@
-createElement.js creates element and add content from fetched API object
+# Overview
+Create and add content to element from fetched API objects properties. Also appends the element to a container
 
 # Exported Functions
 
 ### createAndAppendElement
-Purpose: Create element and append to container. 
+**Purpose**: Create element, add content to it and append to container. 
 
-Parameters: (optional): type, content, container
+Parameters:
+ - `type` (required): What type of element (e.g div, h2, p, ul, li)
+ - `content` (optional): The context in the innerText of the element
+ - `container` (required): The element it will append to
 
-Returns: The created element.
+Return: The created element.
+
 ```Javascript
 
 const parent = document.createElement("div");
