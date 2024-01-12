@@ -13,8 +13,9 @@ Parameters:
 
 Return: The created element.
 
-```Javascript
+**Call example:**
 
+```Javascript
 const parent = document.createElement("div");
 
 const tagName = "p";
@@ -22,10 +23,9 @@ const tagName = "p";
 const innerText = "This is a p tag";
 
 createAndAppendElement({tagName, innerText, parent});
-
-
 ```
 
+***
 
 ### createStoredIngredientsEl(ingredient)
 
