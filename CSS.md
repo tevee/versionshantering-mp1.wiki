@@ -18,6 +18,7 @@ A hamburger menu was made to fulfill the appearance from a mobile view.
 The CSS that was in focus were div tags to imitate 'cards'. All the cards were put inside a wrapper div to have control of positioning. The 'cards' for each recipe all include the same content. CSS used to create each card are padding, margin, border and border-radius, flex, and background color.
 
 ## Contact <body>
+**Anne-lie** The CSS was made with flex and column to make input for name, email and textarea to get under each other.
 
 ## About us <body>
 
