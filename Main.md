@@ -1,5 +1,5 @@
 # Overview
-main.js is the main JavaScript file. All Event Listener is added with the callbackFn 
+main.js is the main JavaScript file. All Event Listener is added with corresponding imported callbackFn as argument.
 
 ## Global variables
 - const ingredientsFormEl: is the element with id getIngredientsForm
@@ -15,14 +15,12 @@ getRecipesByIngredients, getInstructionsFromRecipeById
 
 displaySearchedIngredients, removePrevIngredientSearch, displayError, removePrevRecipeSearch, displayRecipeByIngredients, displayInstructionsForRecipe
 
-
 ## Event Listener
 
-### handleGetAndDisplayIngredients(event)
-
-**Purpose:** Store the searched ingredient in array savedResults.ingredients and displays an element with the stored ingredient.
-
-**Parameters:**
-- (required): `{ event }` is the event of the Event Listener
+### ingredientsFormEl.addEventListener("submit", handleGetAndDisplayIngredients);
+### storedIngredientsContainerEl.addEventListener("click", handleRemoveDisplayedIngredients);
+### searchRecipeFormEl.addEventListener("submit", handleGetRecipesByIngredients);
+### contentContainerEl.addEventListener("click", handlePopUpInstructions);
+### themeModeEl.addEventListener("change", handleDarkMode.change);
 
 ***
