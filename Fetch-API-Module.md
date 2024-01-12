@@ -15,6 +15,11 @@ The Fetch API Module handles communication with the [Spoonacular API](https://sp
 
 **Returns**: Promise of the fetched recipes.
 
+**Call Example**
+```Javascript
+ getRandomRecipes({number: 5, includeTags: "vegetarian, dessert"})
+```
+
 ***
 
 ### getRecipesByIngredients(filters)
@@ -27,6 +32,11 @@ The Fetch API Module handles communication with the [Spoonacular API](https://sp
 
 **Returns**: Promise of the fetched recipes.
 
+**Call Example**
+```Javascript
+ getRecipesByIngredients({ingredients: "sugar,+butter,+apples", includeTags: "vegan"})
+```
+
 ***
 ### getRecipesByIngredientsExtended(filters)
 
@@ -37,6 +47,11 @@ The Fetch API Module handles communication with the [Spoonacular API](https://sp
   - Valid keys: `includeTags`, `excludeTags`, `number`.
 
 **Returns**: Promise of the fetched recipes.
+
+**Call Example**
+```Javascript
+ getRecipesByIngredientsExtended({ingredients: "sugar,+butter,+apples", includeTags: "vegan"})
+```
 
 ***
 
@@ -49,6 +64,11 @@ The Fetch API Module handles communication with the [Spoonacular API](https://sp
 
 **Returns**: Promise of the fetched recipes.
 
+**Call Example**
+```Javascript
+ getRecipesInformation(1702)
+```
+
 ***
 
 ### getInstructionsFromRecipeById(id)
@@ -59,6 +79,11 @@ The Fetch API Module handles communication with the [Spoonacular API](https://sp
 - `id` (required): Id of a recipe.
 
 **Returns**: Promise of the instructions of a recipe.
+
+**Call Example**
+```Javascript
+ getInstructionsFromRecipeById(1703)
+```
 
 
 ## API Communication
