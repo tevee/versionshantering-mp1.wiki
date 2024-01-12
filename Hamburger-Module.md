@@ -1,3 +1,4 @@
+# Overview
 The Hamburger.js module handles the hamburger menu feature.
 
 # Exported Functions
