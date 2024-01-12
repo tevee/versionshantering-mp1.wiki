@@ -22,17 +22,17 @@ Each section is displayed with a grid-layout created in CSS.
 ### Recipes
 HTML layout: **Amanda**
 
-The HTML layout for the "recipe" website page have been made inside a wrapper div tag that contains all the content that the will be able to see. 
+The HTML layout for the "recipe" website page has been made inside a wrapper div tag that contains all the content that will be visible. 
 
-The first thing visible on the page is a form made with a text input that's required to fill with specific ingredients you wish. Each ingredient you add will be added as a filter. You can add as many filters as you would like. When all filters are added, you search and you will recieve recipes from the API based of the filters added.
+The first thing visible on the page is a form made with text input that's required to fill with specific ingredients you wish. Each ingredient added will be added as a filter. It's possible to add as many filters as you would like. When all filters are added, then search and you will receive recipes from the API based on the filters added.
 
 When recipes are displayed each recipe will contain a picture and ingredients needed. If wanted you can display a pop-up with instructions.
 
 ### Contact
 HTML-Css: **Anne-lie**
 I was assigned to the contact page. I made a contact form for the user to contact us if they have any questions.
-In the form i added inputs for name, mejl, text area and a send button. After everyone was almost finished with
-their own pages, we have collaborated with each other with both html and css.
+In the form I added inputs for name, mail, text area, and a send button. After everyone was almost finished with
+their pages, we collaborated with each other with both html and CSS.
 
 
 ### About us
