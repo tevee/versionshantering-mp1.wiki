@@ -1,4 +1,4 @@
-display.js includes: error message, remove displayed elements and loop arrays to create corresponding elements
+display.js handles error message, remove displayed elements and loop arrays to create corresponding elements
 
 # Imported functions
 
