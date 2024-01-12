@@ -6,8 +6,7 @@ Handles all search related Event Listener
 - const searchRecipeFormEl: is the element with id searchRecipe
 
 **Objects:**
-- savedResults
-- property: ingredients, value: array
+- savedResults - property: ingredients, value: array
 
 ## Imported functions
 
