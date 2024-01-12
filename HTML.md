@@ -10,7 +10,7 @@ The navbar contains different CSS depending on the two breakapoints for either m
 ## Website pages
 
 ### Discover
-HTML-layout: **Elvira Ericsson**
+**HTML-layout: Elvira Ericsson**
 
 Discover new recipes on the Discover page which also acts as the Home page. 
 
@@ -25,7 +25,7 @@ Each section is displayed with a grid-layout created in CSS.
 
 
 ### Recipes
-HTML layout: **Amanda**
+**HTML layout: Amanda**
 
 The HTML layout for the "recipe" website page has been made inside a wrapper div tag that contains all the content that will be visible. 
 
@@ -34,14 +34,14 @@ The first thing visible on the page is a form made with text input that's requir
 When recipes are displayed each recipe will contain a picture and ingredients needed. If wanted you can display a pop-up with instructions.
 
 ### Contact
-HTML-Css: **Anne-lie**
+**HTML layout: Anne-lie**
 I was assigned to the contact page. I made a contact form for the user to contact us if they have any questions.
 In the form, I added inputs for name, mail, text area, and a send button. After everyone was almost finished with
 their pages, we collaborated with each other with both HTML and CSS.
 
 
 ### About us
-**HTML: Jesper Andersson**
+**HTML layout: Jesper Andersson**
 
 I have been assigned to make the About page. I started by making an HTML layout to see how it would turn out on my specific page.
 
@@ -55,12 +55,13 @@ I then went over to our CSS file to create the layout we wanted for our About pa
 It's been a fun learning process and the progress hasn't always been super smooth, bumps have been detected and we have worked it out along the way. 
 
 ## Footer
-**HTML: Jesper Andersson**
+**HTML layout: Jesper Andersson**
 
 I was assigned to make the footer for each page. I started by making an HTML layout.
 
 Then I styled the footer in CSS to make sure we got the result we all wanted.
 
-HTML-icons: **Anne-lie**
+### HTML-icons
+**Choosing icons: Anne-lie**
 
 I added the link to the social media icons from Font Awesome and made them links.
