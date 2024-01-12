@@ -1,19 +1,24 @@
 # HTML
 
 ## Heading 
+The heading includes the website name, light/dark mode toggle, and the navbar.
+
+Depending on preferences the website can be set to either lightmode or darkmode by clicking on the toggle.
+
+The navbar contains different CSS depending on the two breakapoints for either mobile och dekstop view. The mobile view navbar contains a hamburger menu to get a more fitting design, unlike the laptop view where the navbar is displayed across the screen.
 
 ## Website pages
 
 ### Discover
 HTML-layout: **Elvira Ericsson**
 
-Discover new recipes on Discover-page that also acts as the Home-page. 
+Discover new recipes on the Discover page which also acts as the Home page. 
 
-There are three sections, one for random recipes, one for gluten free, and one for vegan recipes. 
+There are three sections, one for random recipes, one for gluten-free, and one for vegan recipes. 
 
-The HTML structure has one container that holds the three recipe-sections created with innerHTML in JavaScript. 
+The HTML structure has one container that holds the three recipe sections created with innerHTML in JavaScript. 
 
-Recipe images are randomly picked from API in JavaScipt using fetch, that includes the recipe name as well. 
+Recipe images are randomly picked from API in JavaScipt using fetch, which includes the recipe name as well. 
 
 Each section is displayed with a grid-layout created in CSS.
     
@@ -31,31 +36,31 @@ When recipes are displayed each recipe will contain a picture and ingredients ne
 ### Contact
 HTML-Css: **Anne-lie**
 I was assigned to the contact page. I made a contact form for the user to contact us if they have any questions.
-In the form I added inputs for name, mail, text area, and a send button. After everyone was almost finished with
-their pages, we collaborated with each other with both html and CSS.
+In the form, I added inputs for name, mail, text area, and a send button. After everyone was almost finished with
+their pages, we collaborated with each other with both HTML and CSS.
 
 
 ### About us
 **HTML: Jesper Andersson**
 
-I have been assigned to make the about page. I started off by making a HTML layout to see how it would turn out on my specific page.
+I have been assigned to make the About page. I started by making an HTML layout to see how it would turn out on my specific page.
 
-I created a Wrapper div to make sure that everythig was in one specific box.
-Then I made the taggs stating with (_h2, img, h3 and p_).
+I created a Wrapper div to make sure that everything was in one specific box.
+Then I made the tags stating with (_h2, img, h3, and p_).
 
-I created each image in Adobe Photoshhop to make it fit our sizing. 
+I created each image in Adobe Photoshop to make it fit our sizing. 
 
 I then went over to our CSS file to create the layout we wanted for our About page.
 
-Its been a fun and learning prosses and the progress havent always been super smooth, bumps have been detected and we have worked it out along the way. 
+It's been a fun learning process and the progress hasn't always been super smooth, bumps have been detected and we have worked it out along the way. 
 
 ## Footer
 **HTML: Jesper Andersson**
 
-I was assigned to make the footer for each page. I started off by making a HTML layout.
+I was assigned to make the footer for each page. I started by making an HTML layout.
 
-Then i styled  the footer in CSS to make sue we got the result we all wanted.
+Then I styled the footer in CSS to make sure we got the result we all wanted.
 
 HTML-icons: **Anne-lie**
 
-I added the link to the social media icons from font awesome and made them links.
+I added the link to the social media icons from Font Awesome and made them links.
