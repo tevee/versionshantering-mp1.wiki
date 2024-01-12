@@ -5,7 +5,7 @@
 ## Website pages
 
 ### Discover
-HTML-layout: Elvira
+HTML-layout: **Elvira Ericsson**
 
 Discover new recipes on Discover-page that also acts as the Home-page. 
 
